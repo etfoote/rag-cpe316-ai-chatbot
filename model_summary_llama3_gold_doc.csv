@@ -1,0 +1,2 @@
+model,avg_latency,citation_rate,risky_no_citation_rate
+llama3,40.947825,0.675,0.0

@@ -1,0 +1,3 @@
+model,avg_latency,citation_rate,avg_correctness,risky_no_citation_rate
+llama3,48.22835,0.9,0.7125,0.0
+mistral,69.099275,0.925,0.825,0.0

@@ -1,0 +1,8 @@
+vectorstore/ 
+vectorstore_md/ 
+markdown_cache/ 
+venv/ 
+venv311/ 
+__pycache__/ 
+*.pyc 
+answer_cache.json 

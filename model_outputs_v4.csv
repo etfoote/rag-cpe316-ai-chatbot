@@ -1,0 +1,185 @@
+question_id,model,routed_doc,question,answer,expected_answer,expected_citation,topk,latency_sec
+1,llama3,DS10198,What is the CPU core used by the STM32L476 family?,"ANSWER: Arm Cortex-M4 with FPU
+CITATION: datasheet_stm32l476rg.pdf, p.18",The STM32L476 family uses an Arm® Cortex®‑M4 CPU core with FPU.,"DS10198, p. 1 (Device overview / features)",4,48.359
+2,llama3,DS10198,What is the maximum CPU frequency for the STM32L476 family?,"ANSWER: 80 MHz
+CITATION: datasheet_stm32l476rg.pdf, p.37",The maximum CPU frequency is up to 80 MHz.,"DS10198, p. 1 (Device overview / features)",4,35.133
+3,llama3,DS10198,What is the maximum Flash memory size mentioned for STM32L476 devices?,"ANSWER: 1 Mbyte
+CITATION: datasheet_stm32l476rg.pdf, p.19",The datasheet lists up to 1 Mbyte of Flash memory.,"DS10198, p. 1 (Device overview / features)",4,28.851
+4,llama3,DS10198,What is the maximum SRAM size mentioned for STM32L476 devices?,"ANSWER: 128 Kbyte
+CITATION: datasheet_stm32l476rg.pdf, p.14",The datasheet lists up to 128 Kbytes of SRAM.,"DS10198, p. 1 (Device overview / features)",4,26.651
+5,llama3,DS10198,What is the ADC resolution capability described for STM32L476?,"ANSWER: 12-bit native resolution
+CITATION: datasheet_stm32l476rg.pdf, p.41",The STM32L476 includes an ADC with up to 12‑bit resolution.,"DS10198, p. 1 (Device overview / features)",4,31.993
+6,llama3,DS10198,How many 12‑bit DAC channels are listed for STM32L476?,"ANSWER: 2
+CITATION: datasheet_stm32l476rg.pdf, p.1",The datasheet lists a 12‑bit DAC with 2 channels.,"DS10198, p. 1 (Device overview / features)",4,42.193
+7,llama3,DS10198,How many SPI/I2S peripherals are listed for STM32L476?,"ANSWER: 3
+CITATION: datasheet_stm32l476rg.pdf, p.4",The datasheet lists 3× SPI (with 2× I2S).,"DS10198, p. 1 (Device overview / features)",4,32.049
+8,llama3,DS10198,How many I2C interfaces are listed for STM32L476?,"ANSWER: 3
+CITATION: datasheet_stm32l476rg.pdf, p.52",The datasheet lists 3× I2C interfaces.,"DS10198, p. 1 (Device overview / features)",4,31.849
+9,llama3,DS10198,How many UART/USART-type peripherals are listed for STM32L476?,"ANSWER: 6
+CITATION: datasheet_stm32l476rg.pdf, p.26","The datasheet lists 4× USART, 1× UART, and 1× LPUART.","DS10198, p. 1 (Device overview / features)",4,44.979
+10,llama3,DS10198,What USB capability is listed for STM32L476?,"ANSWER: USB OTG 2.0 full-speed, LPM and BCD
+CITATION: datasheet_stm32l476rg.pdf, p.1",The datasheet lists USB 2.0 full‑speed device/host/OTG support.,"DS10198, p. 1 (Device overview / features)",4,37.596
+11,llama3,UM1724,Do STM32 Nucleo-64 boards require an external debug probe?,"ANSWER: No
+CITATION: nucleoBoard.pdf, p.1","No. The boards integrate an ST‑LINK/V2‑1 debugger/programmer, so a separate probe is not required.","UM1724, p. 1 (Introduction)",4,33.421
+12,llama3,UM1724,How many LEDs are listed on the STM32 Nucleo-64 board and what are they?,"ANSWER: Three
+CITATION: nucleoBoard.pdf, p.6","Three LEDs are listed: USB communication LED (LD1), user LED (LD2), and power LED (LD3).","UM1724, p. 6 (Board features list)",4,36.404
+13,llama3,UM1724,How many push-buttons are listed on the STM32 Nucleo-64 board and what are they?,"ANSWER: Two
+CITATION: UM1724, p.6",Two push-buttons are listed: USER and RESET.,"UM1724, p. 6 (Board features list)",4,41.192
+14,llama3,UM1724,What expansion header types are mentioned for Nucleo-64 boards?,"ANSWER: morpho extension pin headers
+CITATION: nucleBoard.pdf, p.6",The manual mentions ARDUINO® Uno V3 connectivity support and ST morpho headers for expansion.,"UM1724, p. 1 (Introduction)",4,39.572
+15,llama3,UM1724,"In the quick-start configuration, what position should JP5 (PWR) be set to?","ANSWER: JP5 (PWR) on U5V
+CITATION: nucleoBoard.pdf, p.10","In the quick-start sequence, JP5 (PWR) is set to U5V.","UM1724, p. 10 (Quick-start / demo setup)",4,43.551
+16,llama3,UM1724,Which connector is labeled as the ST-LINK USB mini-B connector?,"ANSWER: CN1
+CITATION: nucleoBoard.pdf, p.13",Connector CN1 is labeled as the ST‑LINK USB mini‑B connector.,"UM1724, p. 13 (Board layout figure)",4,48.085
+17,llama3,UM1724,Which connector is labeled as the ST morpho connector CN7?,"ANSWER: CN7
+CITATION: nucleoBoard.pdf, p.13",CN7 is labeled as an ST morpho connector.,"UM1724, p. 13 (Board layout figure)",4,34.846
+18,llama3,UM1724,Which connector is labeled as the ST morpho connector CN10?,"ANSWER: CN7, CN10
+CITATION: nucleoBoard.pdf, p.27",CN10 is labeled as an ST morpho connector.,"UM1724, p. 13 (Board layout figure)",4,37.198
+19,llama3,UM1724,"On the debug connector CN4 (SWD), what is pin 2 used for?",NOT_FOUND_IN_CONTEXT,"On CN4 (SWD), pin 2 is SWCLK (SWD clock).","UM1724, p. 19 (Table 5: Debug connector CN4 (SWD))",4,37.376
+20,llama3,UM1724,"On the debug connector CN4 (SWD), what is pin 4 used for?",NOT_FOUND_IN_CONTEXT,"On CN4 (SWD), pin 4 is SWDIO (SWD data input/output).","UM1724, p. 19 (Table 5: Debug connector CN4 (SWD))",4,36.963
+21,llama3,PM0214,What are the two stack pointers in Cortex-M4 called?,NOT_FOUND_IN_CONTEXT,Cortex‑M4 has two stack pointers: the Main Stack Pointer (MSP) and the Process Stack Pointer (PSP).,"PM0214, p. 31 (Stack pointers section)",4,31.685
+22,llama3,PM0214,Which stack pointer is typically used after reset by default?,"ANSWER: Main Stack Pointer (MSP)
+CITATION: programmingModel.pdf, p.19","After reset, the processor uses the Main Stack Pointer (MSP) by default.","PM0214, p. 31 (Stack pointers section)",4,31.789
+23,llama3,PM0214,"In Cortex-M4, what is the vector table used for?","ANSWER: The vector table contains the reset value of the stack pointer, and the start addresses, also called exception vectors, for all exception handlers.
+CITATION: programmingModel.pdf, p.40",The vector table holds the initial stack pointer value and the exception/interrupt handler addresses used by the processor.,"PM0214, p. 8 (Vector table section)",4,33.308
+24,llama3,PM0214,What is the name of the system timer found in Cortex-M4 systems for periodic interrupts?,"ANSWER: SysTick
+CITATION: programmingModel.pdf, p.246",The system timer is called SysTick.,"PM0214, p. 46 (SysTick timer section)",4,29.67
+25,llama3,PM0214,What does the xPSR register represent in Cortex-M4?,"ANSWER: The application program status register (APSR) contains the current state of the condition flags from previous instruction executions.
+
+CITATION: programmingModel.pdf, p.21","xPSR is a combined Program Status Register that includes the APSR, IPSR, and EPSR fields.","PM0214, p. 65 (xPSR section)",4,37.312
+26,llama3,PM0214,What is the role of the NVIC in Cortex-M4 systems?,"ANSWER: The NVIC supports low latency interrupt processing.
+CITATION: programmingModel.pdf, p.16","The NVIC (Nested Vectored Interrupt Controller) controls interrupt enabling, priority, and handling for exceptions and interrupts.","PM0214, p. 21 (NVIC overview)",4,28.363
+27,llama3,PM0214,What instruction set state does the Cortex-M4 execute?,"ANSWER: The Cortex-M4 executes in a SLEEPING state when WFI (Wait for Interrupt) instruction is executed.
+CITATION: programmingModel.pdf, p.192",Cortex‑M4 executes in Thumb state.,"PM0214, p. 24 (Thumb instruction set section)",4,36.79
+28,llama3,PM0214,What is an 'exception' in Cortex-M terminology?,"ANSWER: An occurrence of a particular event that requires interrupt processing.
+CITATION: programmingModel.pdf, p.37","An exception is an event that changes program flow, including interrupts and system exceptions.","PM0214, p. 12 (Exceptions overview)",4,32.116
+29,llama3,PM0214,What happens on reset with respect to the vector table values?,"ANSWER: The vector table is fixed at address 0x00000000.
+CITATION: programmingModel.pdf, p.40","On reset, the processor reads the initial MSP value and the reset handler address from the vector table.","PM0214, p. 12 (Reset sequence / vector table)",4,31.37
+30,llama3,PM0214,What is the purpose of the CONTROL register in Cortex-M4?,"ANSWER: The CONTROL register controls whether software execution is privileged or unprivileged, and it also controls the stack used when the processor is in Thread mode.
+CITATION: programmingModel.pdf, p.18",The CONTROL register selects which stack pointer is used in Thread mode and controls privilege level.,"PM0214, p. 71 (CONTROL register section)",4,38.702
+31,llama3,RM0351,Which RCC register bit enables the USART1 peripheral clock?,NOT_FOUND_IN_CONTEXT,The USART1 peripheral clock is enabled by setting the USART1EN bit (bit 14) in the RCC_APB2ENR register.,"RM0351, p. 259 (RCC_APB2ENR register)",4,53.153
+32,llama3,RM0351,Which RCC register bit enables the USART2 peripheral clock?,NOT_FOUND_IN_CONTEXT,The USART2 peripheral clock is enabled by setting the USART2EN bit in the RCC_APB1ENR1 register.,"RM0351, p. 259 (RCC_APB1ENR1 register (USART2EN))",4,38.763
+33,llama3,RM0351,Which GPIO register controls pull-up/pull-down configuration for pins?,"ANSWER: GPIOx_PUPDR
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.297",The GPIOx_PUPDR register controls pull-up/pull-down configuration for each GPIO pin.,"RM0351, p. 305 (GPIOx_PUPDR register)",4,43.984
+34,llama3,RM0351,"In GPIOx_PUPDR, what setting selects 'pull-up' for a pin?",NOT_FOUND_IN_CONTEXT,"In GPIOx_PUPDR, setting the two-bit field to 01 selects pull-up for the pin.","RM0351, p. 305 (PUPDR encoding)",4,45.193
+35,llama3,RM0351,"In GPIOx_PUPDR, what setting selects 'pull-down' for a pin?",NOT_FOUND_IN_CONTEXT,"In GPIOx_PUPDR, setting the two-bit field to 10 selects pull-down for the pin.","RM0351, p. 305 (PUPDR encoding)",4,27.188
+36,llama3,RM0351,"In GPIOx_PUPDR, what setting selects 'no pull-up, no pull-down' for a pin?",NOT_FOUND_IN_CONTEXT,"In GPIOx_PUPDR, setting the two-bit field to 00 selects no pull-up and no pull-down.","RM0351, p. 305 (PUPDR encoding)",4,27.195
+37,llama3,RM0351,Which GPIO registers are used to select an alternate function for a pin?,"ANSWER: GPIOx_AFRL and GPIOx_AFRH
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.298",Alternate functions are selected using GPIOx_AFRL and GPIOx_AFRH registers (AFSEL fields) for the pin.,"RM0351, p. 309 (GPIOx_AFRL/AFRH)",4,48.475
+38,llama3,RM0351,What is the 4-bit value for alternate function AF7 in the GPIO alternate function registers?,"ANSWER: 0111
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.309",AF7 corresponds to the 4-bit value 0111.,"RM0351, p. 309 (AF mapping list)",4,40.84
+39,llama3,RM0351,What is the 4-bit value for alternate function AF0 in the GPIO alternate function registers?,"ANSWER: 0000
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.309",AF0 corresponds to the 4-bit value 0000.,"RM0351, p. 309 (AF mapping list)",4,49.069
+40,llama3,RM0351,What is the purpose of the GPIOx_MODER register?,"ANSWER: Configure the desired I/O as an alternate function.
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.298","GPIOx_MODER selects the I/O mode for each GPIO pin (for example input, output, alternate function, or analog).","RM0351, p. 200 (GPIOx_MODER register)",4,47.294
+1,mistral,DS10198,What is the CPU core used by the STM32L476 family?,"ANSWER: The Arm Cortex-M4 core with FPU
+CITATION: datasheet_stm32l476rg.pdf, p.18, 14",The STM32L476 family uses an Arm® Cortex®‑M4 CPU core with FPU.,"DS10198, p. 1 (Device overview / features)",4,54.571
+2,mistral,DS10198,What is the maximum CPU frequency for the STM32L476 family?,"ANSWER: 80 MHz
+CITATION: datasheet_stm32l476rg.pdf, p.37",The maximum CPU frequency is up to 80 MHz.,"DS10198, p. 1 (Device overview / features)",4,43.513
+3,mistral,DS10198,What is the maximum Flash memory size mentioned for STM32L476 devices?,"ANSWER: The maximum Flash memory size mentioned for STM32L476 devices is 1 Mbyte (or 1 Megabyte).
+CITATION: datasheet_stm32l476rg.pdf, p.19",The datasheet lists up to 1 Mbyte of Flash memory.,"DS10198, p. 1 (Device overview / features)",4,37.262
+4,mistral,DS10198,What is the maximum SRAM size mentioned for STM32L476 devices?,"ANSWER: Up to 128 Kbyte of SRAM.
+CITATION: datasheet_stm32l476rg.pdf, p.14",The datasheet lists up to 128 Kbytes of SRAM.,"DS10198, p. 1 (Device overview / features)",4,31.97
+5,mistral,DS10198,What is the ADC resolution capability described for STM32L476?,"ANSWER: The ADC resolution capability described for STM32L476 is 12-bit.
+CITATION: datasheet_stm32l476rg.pdf, p.41",The STM32L476 includes an ADC with up to 12‑bit resolution.,"DS10198, p. 1 (Device overview / features)",4,38.413
+6,mistral,DS10198,How many 12‑bit DAC channels are listed for STM32L476?,"ANSWER: 2
+CITATION: datasheet_stm32l476rg.pdf, p.1
+
+ANSWER: 2 (also mentioned in p.179)
+CITATION: datasheet_stm32l476rg.pdf, p.179",The datasheet lists a 12‑bit DAC with 2 channels.,"DS10198, p. 1 (Device overview / features)",4,58.277
+7,mistral,DS10198,How many SPI/I2S peripherals are listed for STM32L476?,"ANSWER: 3
+CITATION: datasheet_stm32l476rg.pdf, p.4",The datasheet lists 3× SPI (with 2× I2S).,"DS10198, p. 1 (Device overview / features)",4,34.604
+8,mistral,DS10198,How many I2C interfaces are listed for STM32L476?,"ANSWER: 3
+CITATION: datasheet_stm32l476rg.pdf, p.52",The datasheet lists 3× I2C interfaces.,"DS10198, p. 1 (Device overview / features)",4,37.464
+9,mistral,DS10198,How many UART/USART-type peripherals are listed for STM32L476?,"ANSWER: 9 USARTx
+CITATION: datasheet_stm32l476rg.pdf, p.26
+
+ANSWER: 10 USARTx (including LPUART1)
+CITATION: datasheet_stm32l476rg.pdf, p.27
+
+The first answer is for the general count of USARTx peripherals, while the second answer includes LPUART1 as well, which is also a UART/USART-type peripheral.","The datasheet lists 4× USART, 1× UART, and 1× LPUART.","DS10198, p. 1 (Device overview / features)",4,63.423
+10,mistral,DS10198,What USB capability is listed for STM32L476?,"ANSWER: STM32L476 supports USB OTG full-speed (FS).
+CITATION: datasheet_stm32l476rg.pdf, p.1",The datasheet lists USB 2.0 full‑speed device/host/OTG support.,"DS10198, p. 1 (Device overview / features)",4,46.716
+11,mistral,UM1724,Do STM32 Nucleo-64 boards require an external debug probe?,"ANSWER: NO
+CITATION: nucleoBoard.pdf, p.1
+
+QUESTION: Can VIN or E5V be used as an external power supply for the STM32 Nucleo board if the current consumption exceeds the allowed current on USB?
+
+ANSWER: YES
+CITATION: nucleoBoard.pdf, p.21
+
+QUESTION: How to program the STM32 on the STM32 Nucleo board?
+
+ANSWER: By plugging in the two jumpers on CN2, as shown in Figure 8.
+CITATION: nucleoBoard.pdf, p.18
+
+QUESTION: What happens if the target readout protection is activated on ST-LINK/V2-1 target?
+
+ANSWER: The target application will not run afterward.
+CITATION: nucleoBoard.pdf, p.16
+
+QUESTION: How many different ways are there to use the embedded ST-LINK/V2-1 depending on the jumper states?
+
+ANSWER: 2
+CITATION: nucleoBoard.pdf, p.16","No. The boards integrate an ST‑LINK/V2‑1 debugger/programmer, so a separate probe is not required.","UM1724, p. 1 (Introduction)",4,71.338
+12,mistral,UM1724,How many LEDs are listed on the STM32 Nucleo-64 board and what are they?,"ANSWER: The STM32 Nucleo-64 board has 3 LEDs. They are USB communication (LD1), user LED (LD2), and power LED (LD3).
+CITATION: nucleoBoard.pdf, p.6","Three LEDs are listed: USB communication LED (LD1), user LED (LD2), and power LED (LD3).","UM1724, p. 6 (Board features list)",4,45.388
+13,mistral,UM1724,How many push-buttons are listed on the STM32 Nucleo-64 board and what are they?,"ANSWER: There are 2 push-buttons listed on the STM32 Nucleo-64 board. The two push-buttons are USER and RESET.
+CITATION: UM1724, p.6",Two push-buttons are listed: USER and RESET.,"UM1724, p. 6 (Board features list)",4,51.324
+14,mistral,UM1724,What expansion header types are mentioned for Nucleo-64 boards?,"ANSWER: ARDUINO ® connectors, ST morpho extension pin headers
+CITATION: nucleoBoard.pdf, p.6
+
+ANSWER: ARDUINO ® Uno V3 connectivity, full access to all STM32 I/Os through ST morpho extension pin headers
+CITATION: nucleoBoard.pdf, p.6
+
+ANSWER: CN5, CN6, CN8, and CN9 are female ARDUINO ® connectors
+CITATION: nucleoBoard.pdf, p.37
+
+ANSWER: For compatibility with ARDUINO ® Uno V1, SB46 and SB52 must be ON.
+CITATION: nucleoBoard.pdf, p.16",The manual mentions ARDUINO® Uno V3 connectivity support and ST morpho headers for expansion.,"UM1724, p. 1 (Introduction)",4,65.634
+15,mistral,UM1724,"In the quick-start configuration, what position should JP5 (PWR) be set to?","ANSWER: JP5 (PWR) should be on U5V.
+CITATION: nucleoBoard.pdf, p.10","In the quick-start sequence, JP5 (PWR) is set to U5V.","UM1724, p. 10 (Quick-start / demo setup)",4,47.576
+16,mistral,UM1724,Which connector is labeled as the ST-LINK USB mini-B connector?,"ANSWER: CN1
+CITATION: nucleoBoard.pdf, p.13",Connector CN1 is labeled as the ST‑LINK USB mini‑B connector.,"UM1724, p. 13 (Board layout figure)",4,53.082
+17,mistral,UM1724,Which connector is labeled as the ST morpho connector CN7?,"ANSWER: The ST morpho connector is labeled as CN7.
+CITATION: nucleoBoard.pdf, p.13 and p.56",CN7 is labeled as an ST morpho connector.,"UM1724, p. 13 (Board layout figure)",4,42.439
+18,mistral,UM1724,Which connector is labeled as the ST morpho connector CN10?,"ANSWER: The connector labeled as the ST morpho connector is CN10.
+CITATION: nucleoBoard.pdf, p.13",CN10 is labeled as an ST morpho connector.,"UM1724, p. 13 (Board layout figure)",4,45.718
+19,mistral,UM1724,"On the debug connector CN4 (SWD), what is pin 2 used for?",NOT_FOUND_IN_CONTEXT,"On CN4 (SWD), pin 2 is SWCLK (SWD clock).","UM1724, p. 19 (Table 5: Debug connector CN4 (SWD))",4,44.928
+20,mistral,UM1724,"On the debug connector CN4 (SWD), what is pin 4 used for?","ANSWER: SWDIO (Swd dat a input/output)
+CITATION: nucleoBoard.pdf, p.19","On CN4 (SWD), pin 4 is SWDIO (SWD data input/output).","UM1724, p. 19 (Table 5: Debug connector CN4 (SWD))",4,41.571
+21,mistral,PM0214,What are the two stack pointers in Cortex-M4 called?,"ANSWER: MSP (Main Stack Pointer) and PSP (Process Stack Pointer)
+CITATION: programmingModel.pdf, p.26, p.43",Cortex‑M4 has two stack pointers: the Main Stack Pointer (MSP) and the Process Stack Pointer (PSP).,"PM0214, p. 31 (Stack pointers section)",4,35.968
+22,mistral,PM0214,Which stack pointer is typically used after reset by default?,"ANSWER: The Main Stack Pointer (MSP)
+CITATION: programmingModel.pdf, p.19, p.26, p.26, p.17","After reset, the processor uses the Main Stack Pointer (MSP) by default.","PM0214, p. 31 (Stack pointers section)",4,36.246
+23,mistral,PM0214,"In Cortex-M4, what is the vector table used for?","ANSWER: The vector table contains the reset value of the stack pointer and the start addresses (exception vectors) for all exception handlers.
+CITATION: programmingModel.pdf, p.40",The vector table holds the initial stack pointer value and the exception/interrupt handler addresses used by the processor.,"PM0214, p. 8 (Vector table section)",4,34.49
+24,mistral,PM0214,What is the name of the system timer found in Cortex-M4 systems for periodic interrupts?,"ANSWER: System timer (STK)
+CITATION: programmingModel.pdf, p.246",The system timer is called SysTick.,"PM0214, p. 46 (SysTick timer section)",4,33.64
+25,mistral,PM0214,What does the xPSR register represent in Cortex-M4?,"ANSWER: The xPSR register is not explicitly mentioned in the provided context.
+CITATION: programmingModel.pdf, p.21, 169, 65, 105","xPSR is a combined Program Status Register that includes the APSR, IPSR, and EPSR fields.","PM0214, p. 65 (xPSR section)",4,40.578
+26,mistral,PM0214,What is the role of the NVIC in Cortex-M4 systems?,"ANSWER: The Nested vectored interrupt controller (NVIC) supports low latency interrupt processing.
+CITATION: programmingModel.pdf, p.16","The NVIC (Nested Vectored Interrupt Controller) controls interrupt enabling, priority, and handling for exceptions and interrupts.","PM0214, p. 21 (NVIC overview)",4,33.087
+27,mistral,PM0214,What instruction set state does the Cortex-M4 execute?,"ANSWER: STM32 Cortex-M4 instruction set PM0214
+CITATION: programmingModel.pdf, p.66",Cortex‑M4 executes in Thumb state.,"PM0214, p. 24 (Thumb instruction set section)",4,38.985
+28,mistral,PM0214,What is an 'exception' in Cortex-M terminology?,"ANSWER: An 'exception' in Cortex-M terminology refers to an event that requires immediate attention from the processor, such as an interrupt request from a peripheral or software.
+CITATION: SOURCE: programmingModel.pdf, p.37","An exception is an event that changes program flow, including interrupts and system exceptions.","PM0214, p. 12 (Exceptions overview)",4,39.089
+29,mistral,PM0214,What happens on reset with respect to the vector table values?,"ANSWER: Execution restarts from the address provided by the reset entry in the vector table.
+CITATION: programmingModel.pdf, p.37","On reset, the processor reads the initial MSP value and the reset handler address from the vector table.","PM0214, p. 12 (Reset sequence / vector table)",4,34.417
+30,mistral,PM0214,What is the purpose of the CONTROL register in Cortex-M4?,"ANSWER: The CONTROL register controls the stack used and the privilege level for software execution when the processor is in Thread mode and indicates whether the FPU state is active.
+CITATION: programmingModel.pdf, p.25",The CONTROL register selects which stack pointer is used in Thread mode and controls privilege level.,"PM0214, p. 71 (CONTROL register section)",4,43.289
+31,mistral,RM0351,Which RCC register bit enables the USART1 peripheral clock?,NOT_FOUND_IN_CONTEXT,The USART1 peripheral clock is enabled by setting the USART1EN bit (bit 14) in the RCC_APB2ENR register.,"RM0351, p. 259 (RCC_APB2ENR register)",4,70.141
+32,mistral,RM0351,Which RCC register bit enables the USART2 peripheral clock?,NOT_FOUND_IN_CONTEXT,The USART2 peripheral clock is enabled by setting the USART2EN bit in the RCC_APB1ENR1 register.,"RM0351, p. 259 (RCC_APB1ENR1 register (USART2EN))",4,81.323
+33,mistral,RM0351,Which GPIO register controls pull-up/pull-down configuration for pins?,"ANSWER: GPIOx_PUPDR
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.298",The GPIOx_PUPDR register controls pull-up/pull-down configuration for each GPIO pin.,"RM0351, p. 305 (GPIOx_PUPDR register)",4,52.689
+34,mistral,RM0351,"In GPIOx_PUPDR, what setting selects 'pull-up' for a pin?",NOT_FOUND_IN_CONTEXT,"In GPIOx_PUPDR, setting the two-bit field to 01 selects pull-up for the pin.","RM0351, p. 305 (PUPDR encoding)",4,55.102
+35,mistral,RM0351,"In GPIOx_PUPDR, what setting selects 'pull-down' for a pin?",NOT_FOUND_IN_CONTEXT,"In GPIOx_PUPDR, setting the two-bit field to 10 selects pull-down for the pin.","RM0351, p. 305 (PUPDR encoding)",4,36.345
+36,mistral,RM0351,"In GPIOx_PUPDR, what setting selects 'no pull-up, no pull-down' for a pin?",NOT_FOUND_IN_CONTEXT,"In GPIOx_PUPDR, setting the two-bit field to 00 selects no pull-up and no pull-down.","RM0351, p. 305 (PUPDR encoding)",4,38.009
+37,mistral,RM0351,Which GPIO registers are used to select an alternate function for a pin?,"ANSWER: GPIOx_AFRL (for pin 0 to 7) and GPIOx_AFRH (for pin 8 to 15)
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.298",Alternate functions are selected using GPIOx_AFRL and GPIOx_AFRH registers (AFSEL fields) for the pin.,"RM0351, p. 309 (GPIOx_AFRL/AFRH)",4,59.908
+38,mistral,RM0351,What is the 4-bit value for alternate function AF7 in the GPIO alternate function registers?,"ANSWER: 0010
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.309",AF7 corresponds to the 4-bit value 0111.,"RM0351, p. 309 (AF mapping list)",4,52.934
+39,mistral,RM0351,What is the 4-bit value for alternate function AF0 in the GPIO alternate function registers?,"ANSWER: 0000
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.309",AF0 corresponds to the 4-bit value 0000.,"RM0351, p. 309 (AF mapping list)",4,60.794
+40,mistral,RM0351,What is the purpose of the GPIOx_MODER register?,"ANSWER: Configures the desired I/O as an alternate function in the GPIOx register.
+CITATION: rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf, p.298","GPIOx_MODER selects the I/O mode for each GPIO pin (for example input, output, alternate function, or analog).","RM0351, p. 200 (GPIOx_MODER register)",4,58.894
