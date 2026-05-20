@@ -23,9 +23,16 @@ from langchain_text_splitters import (
 from langchain_chroma import Chroma
 from langchain_ollama import OllamaEmbeddings
 
-DATA_PATH = r"C:\Users\etfoo\316Datasheets"
-DB_PATH = "vectorstore_md"
-MARKDOWN_CACHE_DIR = "markdown_cache"
+# ---------------------------------------------------------------------------
+# Paths — all relative to the repo root, works on Windows and Mac
+# ---------------------------------------------------------------------------
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT_DIR = os.path.dirname(BASE_DIR)  # one level up from app/ folder
+
+DATA_PATH = os.path.join(ROOT_DIR, "datasheets")
+DB_PATH = os.path.join(ROOT_DIR, "vectorstore_md")
+MARKDOWN_CACHE_DIR = os.path.join(ROOT_DIR, "markdown_cache")
+
 EMBED_MODEL = "nomic-embed-text"
 
 CHUNK_SIZE = 800
@@ -106,7 +113,10 @@ def chunks_for_page(page_text, page_num_1based, doc_id, doc_name,
 
 def main():
     if not os.path.isdir(DATA_PATH):
-        raise FileNotFoundError(f"PDF source dir not found: {DATA_PATH}")
+        raise FileNotFoundError(
+            f"PDF source dir not found: {DATA_PATH}\n"
+            f"Create a 'datasheets/' folder in the repo root and place your PDFs there."
+        )
 
     pdf_files = sorted(f for f in os.listdir(DATA_PATH) if f.lower().endswith(".pdf"))
     if not pdf_files:
