@@ -30,7 +30,7 @@ CANDIDATE_POOL_MULTIPLIER = 6
 CONTEXT_CHARS             = 450  # chars per chunk in prompt — reduced from 600
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DB_PATH  = os.path.join(BASE_DIR, "vectorstore")
+DB_PATH  = DB_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "vectorstore")
 
 # Answer cache
 CACHE_KEY  = "answer_cache"
