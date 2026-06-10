@@ -98,14 +98,17 @@ def main():
 
     print("Creating embeddings...")
     embeddings = OllamaEmbeddings(model=EMBED_MODEL)
-
     print("Building vector store...")
-    Chroma.from_documents(
-        documents=splits,
-        embedding=embeddings,
+    vectorstore = Chroma(
+        embedding_function=embeddings,
         persist_directory=DB_PATH
     )
-
+    BATCH_SIZE = 50
+    total = len(splits)
+    for i in range(0, total, BATCH_SIZE):
+        batch = splits[i:i + BATCH_SIZE]
+        vectorstore.add_documents(batch)
+        print(f"  Embedded {min(i + BATCH_SIZE, total)} / {total} chunks")
     print("Index built successfully.")
 
 if __name__ == "__main__":
