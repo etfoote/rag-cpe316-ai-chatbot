@@ -63,10 +63,11 @@ pip install -r requirements.txt
 
 Download Ollama from [ollama.com](https://ollama.com) and install it.
 
-Then pull the two required models:
+Then pull the three required models:
 
 ```bash
 ollama pull llama3
+ollama pull mistral
 ollama pull nomic-embed-text
 ```
 
