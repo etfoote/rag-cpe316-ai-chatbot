@@ -176,8 +176,14 @@ def format_context(docs) -> str:
 def extract_answer_and_citation(raw_answer: str) -> Tuple[Optional[str], Optional[str]]:
     if raw_answer.strip().upper() == "NOT_FOUND_IN_CONTEXT":
         return None, None
-    answer_match   = re.search(r"ANSWER:\s*(.*?)(?:\n|$)", raw_answer, flags=re.IGNORECASE | re.DOTALL)
-    citation_match = re.search(r"CITATION:\s*(.*)",         raw_answer, flags=re.IGNORECASE | re.DOTALL)
+    answer_match = re.search(
+        r"ANSWER:\s*(.*?)(?=\nCITATION:|\Z)",
+        raw_answer, flags=re.IGNORECASE | re.DOTALL
+    )
+    citation_match = re.search(
+        r"CITATION:\s*(.*?)(?=\nANSWER:|\Z)",
+        raw_answer, flags=re.IGNORECASE | re.DOTALL
+    )
     answer   = answer_match.group(1).strip()   if answer_match   else raw_answer.strip()
     citation = citation_match.group(1).strip() if citation_match else None
     return answer, citation
